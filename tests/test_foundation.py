@@ -38,7 +38,3 @@ class FoundationTests(unittest.TestCase):
             prompt.assert_not_called()
             network.assert_not_called()
         self.assertEqual(output.getvalue(), "")
-
-    @unittest.skip("Requires a real device, fresh PO opt-in and future SAF backend")
-    def test_external_storage_integration(self):
-        self.fail("Integration is outside issue #1")
